@@ -1,6 +1,4 @@
-The Database
-
-The mail table is the `seminars` one 
+The main table is the **seminars** table of course... 
 
 ```sql
 +-------------------+------------------+------+-----+---------+----------------+
