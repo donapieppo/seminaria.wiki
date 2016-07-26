@@ -27,3 +27,9 @@ The mail table is the `seminars` one
 +-------------------+------------------+------+-----+---------+----------------+
 ```
 
+   * duration: minutes 
+   * place_id: referals to the places table but can be also a simple string in place_description
+   * speaker_title: sig/sig.ra/dott/dott.ssa in italian or mr/msr/dott or ....
+   * title: 
+  
+
