@@ -1,0 +1,29 @@
+The Database
+
+The mail table is the `seminars` one 
+
+```sql
++-------------------+------------------+------+-----+---------+----------------+
+| Field             | Type             | Null | Key | Default | Extra          |
++-------------------+------------------+------+-----+---------+----------------+
+| id                | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
+| user_id           | int(10) unsigned | YES  | MUL | NULL    |                |
+| date              | datetime         | YES  |     | NULL    |                |
+| duration          | int(3)           | YES  |     | NULL    |                |
+| place_id          | int(10)          | YES  |     | NULL    |                |
+| place_description | text             | YES  |     | NULL    |                |
+| speaker           | varchar(250)     | YES  |     | NULL    |                |
+| speaker_title     | char(20)         | YES  |     | NULL    |                |
+| committee         | varchar(200)     | YES  |     | NULL    |                |
+| title             | varchar(250)     | YES  |     | NULL    |                |
+| abstract          | text             | YES  |     | NULL    |                |
+| file              | varchar(200)     | YES  |     | NULL    |                |
+| link              | varchar(250)     | YES  |     | NULL    |                |
+| link_text         | varchar(255)     | YES  |     | NULL    |                |
+| alert_message     | varchar(255)     | YES  |     | NULL    |                |
+| alert_deadline    | datetime         | YES  |     | NULL    |                |
+| serial_id         | int(10)          | YES  | MUL | NULL    |                |
+| cycle_id          | int(10)          | YES  | MUL | NULL    |                |
++-------------------+------------------+------+-----+---------+----------------+
+```
+
