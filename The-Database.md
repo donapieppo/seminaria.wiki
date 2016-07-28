@@ -1,27 +1,28 @@
 In university we have departments (here we call them organizations)
 
 ```sql
-CREATE TABLE `organizations` (
-  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
-  `name` varchar(255) NOT NULL,
-  `description` blob DEFAULT NULL,
-  PRIMARY KEY (`id`),
-) ENGINE=InnoDB DEFAULT CHARSET=utf8;
++-------------+------------------+------+-----+---------+----------------+
+| Field       | Type             | Null | Key | Default | Extra          |
++-------------+------------------+------+-----+---------+----------------+
+| id          | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
+| name        | varchar(255)     | NO   |     | NULL    |                |
+| description | blob             | YES  |     | NULL    |                |
++-------------+------------------+------+-----+---------+----------------+
 ```
 
 and users 
 
 ```sql
-CREATE TABLE `users` (
-  `id` int(10) unsigned NOT NULL AUTO_INCREMENT,
-  `upn` varchar(255) NOT NULL,
-  `name` varchar(255) DEFAULT NULL,
-  `surname` varchar(255) DEFAULT NULL,
-  `email` varchar(255) DEFAULT NULL, 
-  `updated_at` datetime DEFAULT NULL,
-  PRIMARY KEY (`id`),
-  KEY `index_upn_on_users` (`upn`),
-) ENGINE=InnoDB DEFAULT CHARSET=utf8;
++------------+------------------+------+-----+---------+----------------+
+| Field      | Type             | Null | Key | Default | Extra          |
++------------+------------------+------+-----+---------+----------------+
+| id         | int(10) unsigned | NO   | PRI | NULL    | auto_increment |
+| upn        | varchar(255)     | NO   | MUL | NULL    |                |
+| name       | varchar(255)     | YES  |     | NULL    |                |
+| surname    | varchar(255)     | YES  |     | NULL    |                |
+| email      | varchar(255)     | YES  |     | NULL    |                |
+| updated_at | datetime         | YES  |     | NULL    |                |
++------------+------------------+------+-----+---------+----------------+
 ```
 
 The main table is the **seminars** table of course... 
