@@ -85,3 +85,13 @@ and `rooms` table:
 +-------------+------------------+------+-----+---------+----------------+
 ```
 
+Regarding permission we set an `admin` table that contains permission
+for users in particular organization.
+
+Permissions are not about promoting (submitting) new seminars as all authenticatd users can, 
+but are abount permission to 
+
+   * modify seminars submitted by others
+   * modify organization properties
+   * manage repayments
+   * [...]
