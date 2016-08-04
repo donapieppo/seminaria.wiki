@@ -1,7 +1,8 @@
 # Requirements
 
 Seminaria is a project made in [ruby on rails](http://rubyonrails.org) with mysql database. 
-So you must have the 2.x ruby language and a mysql server.
+So you must have the 2.2.x ruby language and a mysql server.
+We use 2.3 ruby version with rvm.
 
 # Clone
 
