@@ -1,4 +1,4 @@
-# Use Docker (ctually docker compose) to see seminaria in action
+# Use Docker (actually docker compose) to see seminaria in action
 
 There is a Dockerfile and docker-compose.yml which loads 
 ruby 2.3, installs databases, copy the seminaria project etc etc.
@@ -8,9 +8,9 @@ password and secret keys.
 
     # git clone https://github.com/donapieppo/seminaria.git
     # cd seminaria
-    # vi docker-compose.yml # in order to set secret keys
-    # docker-compose run web rake db:create
-    # docker-compose run web rake db:schema:load
+    # vi docker-compose.yml                       # in order to set secret keys
+    # docker-compose run web rake db:create       # create seminaria database  
+    # docker-compose run web rake db:schema:load  # loads seminaria schema
     # docker-compose run web up
 
 Now verify that `rails server -b 0.0.0.0` is running:
