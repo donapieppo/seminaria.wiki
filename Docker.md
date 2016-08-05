@@ -1,31 +1,32 @@
-# Use Docker to see seminaria in action
+# Use Docker (ctually docker compose) to see seminaria in action
 
-There is a Dockerfile which loads 
+There is a Dockerfile and docker-compose.yml which loads 
 ruby 2.3, installs databases, copy the seminaria project etc etc.
 
-You have to change the Dockerfile in order to set 
+You have to change the docker-compose.yml in order to set 
 password and secret keys.
 
     # git clone https://github.com/donapieppo/seminaria.git
     # cd seminaria
-    # vi Dockerfile # in order to set secret keys
-    # docker build -t seminaria .
-    # docker run -i -t seminaria
+    # vi docker-compose.yml # in order to set secret keys
+    # docker-compose run web rake db:create
+    # docker-compose run web rake db:schema:load
+    # docker-compose run web up
 
 Now verify that `rails server -b 0.0.0.0` is running:
 
-    # docker ps
+    # docker-compose ps
 
 shoud return something like
 
-    # CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS               NAMES
-    # 3ee04824018e        seminaria                 "/bin/bash"         3 minutes ago       Up 3 minutes        3000/tcp            small_blackwell
+```bash
+     Name                    Command               State           Ports          
+---------------------------------------------------------------------------------
+seminaria_db_1    docker-entrypoint.sh mysqld      Up      3306/tcp               
+seminaria_web_1   bundle exec rails s -p 300 ...   Up      0.0.0.0:3000->3000/tcp 
+```
 
-and with the right container id you should be able to find the ip address
-
-    # docker inspect seminaria | grep IPAddr
-
-Now you can open your browser to `http://ipaddress:3000`
+Now you can open your browser to `http://127.0.0.1:3000`
 
 
     
